@@ -287,6 +287,10 @@
   font-size: 0.9rem;
   margin: 5px;
 }
+.sign-in-button:hover {
+  background-color: rgb(255, 216, 20, 0.5);
+}
+
 .bottom-start {
   font-size: 0.7rem;
 }
