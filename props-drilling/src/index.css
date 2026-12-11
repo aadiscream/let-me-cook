@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  /* overflow: hidden; */
+  scrollbar-width: none;
+}
+
+.parent {
+  width: 100%;
+  min-height: 100vh;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
