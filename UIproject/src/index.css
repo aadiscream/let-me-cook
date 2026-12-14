@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI";
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  scrollbar-width: none;
+}
+::-webkit-scrollbar {
+  scrollbar-width: 1px;
+}
+
+#right::-webkit-scrollbar {
+  display: none;
+}
